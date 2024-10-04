@@ -71,7 +71,7 @@ Or, you can even define it as a postfix function, if you like RPN:
 fn (a) (b) add = a + b
 ```
 
-More information about functions can be found in the [Functions](https://github.com/EpitechPromo2026/B-FUN-500-PAR-5-2-glados-jeremy.elalouf/wiki/Functions-in-EK) section.
+More information about functions can be found in the [Functions](Functions-in-EK) section.
 
 ### Modules
 
