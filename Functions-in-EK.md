@@ -93,4 +93,4 @@ As you can see, the function calls itself in the function body. Recursive functi
 
 ## Function bodies
 
-Function bodies in EK are expressions, which means that they can be any valid expression in EK. You can also use the can find more information about expressions in the [Expressions](Expressions-in-EK.md) section.
+Function bodies in EK are expressions, which means that they can be any valid expression in EK. You can also use the can find more information about expressions in the [Expressions](Expressions-in-EK) section.
